@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Standing Orders — Group Project (5 Screens)</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- AOS (scroll animations) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet"/>
+
+  <style>
+    :root{
+      --dark:#243047;
+      --muted:#6b7785;
+      --accent1: #FF7A59; /* orange */
+      --accent2: #FFB6C1; /* pink */
+      --accent3: #FFDCA8; /* light yellow */
+      --card-radius: 14px;
+    }
+    body{
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg,#fffefc,#fff7fb);
+      color:var(--dark);
+      padding:20px 10px;
+    }
+
+    .shell{ max-width:1100px; margin:0 auto; }
+
+    .brand-bubble{
+      width:66px;height:66px;border-radius:14px;
+      background: linear-gradient(135deg,var(--accent1),var(--accent2));
+      display:flex;align-items:center;justify-content:center;font-weight:800;color:white;
+      box-shadow: 0 10px 30px rgba(255,122,89,0.12);
+    }
+
+    .nav-pills .nav-link{ border-radius:12px; margin:4px; color:var(--dark); }
+    .nav-pills .nav-link.active{ background: linear-gradient(90deg,#ffdede,#fff0d6); box-shadow:0 8px 18px rgba(37,50,80,0.06); }
+
+    .panel{
+      border-radius:var(--card-radius);
+      padding:18px;
+      box-shadow: 0 12px 40px rgba(20,30,60,0.06);
+      overflow:hidden;
+    }
+
+    .panel.intro { background: linear-gradient(135deg,#fff7f5,#fff0fb); }
+    .panel.standing { background: linear-gradient(135deg,#fffaf0,#fff8ec); }
+    .panel.case1 { background: linear-gradient(135deg,#fff6f0,#fff9f5); }
+    .panel.case2 { background: linear-gradient(135deg,#fff8f2,#f3fff9); }
+    .panel.findings { background: linear-gradient(135deg,#fffaf8,#f3f3ff); }
+
+    h3.title { color:var(--dark); font-weight:800; }
+    .muted { color:var(--muted); font-size:0.95rem; }
+
+    .chip {
+      display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(36,48,71,0.06);
+      color:var(--dark); font-weight:600;
+    }
+
+    .copyright {
+      margin-top:14px;padding:10px;border-radius:10px;background:linear-gradient(90deg,#fff,#fbfffb);
+      font-size:0.88rem;color:var(--muted);
+      border-top:1px solid rgba(36,48,71,0.03); text-align:center;
+    }
+
+    .qa { background: white; border-radius:10px; padding:12px; box-shadow:0 6px 18px rgba(10,20,40,0.03); }
+
+    a.link { color:var(--accent1); text-decoration:underline; font-weight:600; }
+
+    @media(max-width:767px){ .brand-bubble{width:52px;height:52px} }
+  </style>
+</head>
+<body>
+  <div class="shell">
+
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <div class="brand-bubble animate__animated animate__pulse">SO</div>
+      <div>
+        <div class="title" style="font-size:1.3rem">Standing Orders — Group Project</div>
+        
+      </div>
+      <div class="ms-auto text-end">
+        <div class="chip">For: Dr. M. Showry, Professor, IBS</div>
+        <div class="muted" style="font-size:0.85rem;margin-top:6px;font:bold"> <strong> © Created by Shravya Sri for educational purposes</strong></div>
+      </div>
+    </div>
+
+    <!-- Nav -->
+    <ul class="nav nav-pills justify-content-center mb-4" id="tabs" role="tablist">
+      <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#tab1" type="button">1. Introduction</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab2" type="button">2. Standing Orders</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab3" type="button">3. Case — Infosys</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab4" type="button">4. Case — Western India Match</button></li>
+      <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#tab5" type="button">5. Findings</button></li>
+    </ul>
+
+    <div class="tab-content">
+
+      <!-- TAB 1: INTRODUCTION -->
+      <div class="tab-pane fade show active" id="tab1">
+        <div class="panel intro animate__animated animate__fadeInUp">
+          <h3 class="title">Introduction</h3>
+          <p class="muted">Project: <strong>Study of Standing Orders — Two case studies</strong></p>
+
+          <h5 class="mt-3">Team Members</h5>
+          <div class="table-responsive">
+            <table class="table align-middle">
+              <thead><tr><th>Name</th><th>Enrollment Number</th><th>Role</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Jyothirmayee Vajja (Jyothi)</strong></td><td>24BSPHH01C1470</td><td><strong>Team Leader</strong></td></tr>
+                <tr><td><strong>Shravya Sri Peddiraju</strong></td><td>24BSPHH01C1249</td><td>Dash Board</td></tr>
+                <tr><td><strong>Koninika Mitra</strong></td><td>24BSOHH01C0639</td><td>Research and Documentation</td></tr>
+                <tr><td><strong>R. Sarvani</strong></td><td>24BSPHH01C1177</td><td>Research and Documentation</td></tr>
+                <tr><td><strong>Revathi Dusa</strong></td><td>24BSPHH01C1034</td><td>Research and Documentation</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="row mt-3">
+            <div class="col-md-6">
+              <h6 class="mb-1">Project Submitted to: </h6>
+              <div class="muted"><strong>Dr. M. Showry</strong> — Associate Professor in HRM</div>
+            </div>
+            <div class="col-md-6 text-md-end">
+              <h6 class="mb-1">Case Studies</h6>
+              <div class="muted">Case 1: Infosys — HR advisory on working hours (9.15 hrs)<br>Case 2: Western India Match Co. Ltd. v. Workmen (AIR 1973 SC 2650)</div>
+            </div>
+          </div>
+
+
+          <div class="copyright mt-4">
+            © Created by <strong>Shravya Sri</strong> for educational purposes — to submit to <strong>Dr. M. Showry</strong>, Professor, IBS.
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: STANDING ORDERS -->
+      <div class="tab-pane fade" id="tab2">
+        <div class="panel standing animate__animated animate__fadeInUp">
+          <h3 class="title">Standing Orders — Simple & Clear</h3>
+
+          <h5 class="mt-3">What are Standing Orders?</h5>
+          <p class="muted">Standing Orders are a set of written rules that explain how employees are classified, what conduct is expected, how disciplinary matters are handled, how suspension and termination work, and other workplace norms. They give clarity and fairness to both employers and workers.</p>
+
+          <h5 class="mt-3">Key sections / things that come under Standing Orders</h5>
+          <ul class="muted">
+            <li>Classification of employees (permanent, temporary, casual)</li>
+            <li>Working hours, shifts, attendance and overtime</li>
+            <li>Holidays, leave and absenteeism rules</li>
+            <li>Misconduct definitions and disciplinary procedures</li>
+            <li>Suspension rules and subsistence allowance</li>
+            <li>Termination, notice periods, and retrenchment basics</li>
+            <li>Grievance and appeal procedures</li>
+          </ul>
+
+          <h5 class="mt-3">Importance</h5>
+          <p class="muted">Standing Orders ensure uniformity, prevent arbitrary actions, protect rights, and act as legal documents courts can enforce. They are especially important for worker protection and clear HR governance.</p>
+
+          <h5 class="mt-3">Advantages</h5>
+          <ul class="muted">
+            <li>Transparency and predictability</li>
+            <li>Reduced disputes when followed</li>
+            <li>Legal backing for fair procedure</li>
+          </ul>
+
+          <h5 class="mt-3">Limitations / cautions</h5>
+          <ul class="muted">
+            <li>Can be rigid if poorly drafted</li>
+            <li>Must be aligned with company policy — inconsistencies cause problems</li>
+            <li>Requires regular review to stay relevant</li>
+          </ul>
+
+          <div class="copyright mt-4">
+            © Created by <strong>Shravya Sri</strong> for educational purposes — to submit to <strong>Dr. M. Showry</strong>, Professor, IBS.
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: CASE 1 - INFOSYS -->
+      <div class="tab-pane fade" id="tab3">
+        <div class="panel case1 animate__animated animate__fadeInUp">
+          <h3 class="title">Case Study 1 — Infosys (Working hours advisory)</h3>
+
+          <h6 class="mt-2">Background (short)</h6>
+          <p class="muted">Infosys, a large IT employer, issued internal advisories encouraging employees to limit daily work to about 9 hours 15 minutes when working remotely. This was framed as a wellness initiative after public discussion about very long workweeks in the industry.</p>
+
+          <h6 class="mt-3">What happened</h6>
+          <ul class="muted">
+            <li>Senior mentions of long work hours prompted HR to nudge employees to limit hours.</li>
+            <li>Company shared a Code of Conduct and internal advisories to promote work-life balance.</li>
+            <li>Organization used alerts and manager communications to reduce excessive logged hours.</li>
+          </ul>
+
+          <h6 class="mt-3">Relevant links</h6>
+          <ul class="muted">
+            <li><a class="link" href="https://launchpad.infosysapps.com/assets/pdfs/CodeofConduct_FinalVersion_12.07.2019.pdf" target="_blank">Infosys — Code of Conduct (official PDF)</a></li>
+            <li><a class="link" href="https://economictimes.indiatimes.com/tech/information-tech/mind-your-health-please-infosys-flags-employees-working-longer-hours-at-home/articleshow/122144941.cms" target="_blank">News: "Mind your health please" — Economic Times</a></li>
+            <li><a class="link" href="https://timesofindia.indiatimes.com/education/news/9-15-hrs-a-day-is-enough-infosys-nudges-staff-on-balance-after-murthys-70-hour-workweek-remark/articleshow/122195082.cms" target="_blank">News: Times of India — 9.15-hour advisory</a></li>
+          </ul>
+
+          <hr>
+
+          <h5 class="mt-3">Questionnaire — <strong>Mubeena Khan</strong></h5>
+          <div class="mt-2">
+            <!-- Q&A list -->
+            <div class="qa">
+              <ol>
+                <li><strong>Q1:</strong> Do you know about the 9.15-hour advisory? <br><em>A:</em> Yes — I saw an internal mail and a short note on the employee portal last month.</li>
+                <li><strong>Q2:</strong> Did the advisory change how you work? <br><em>A:</em> Slightly — I started logging off earlier on most days but had to finish tasks next morning sometimes.</li>
+                <li><strong>Q3:</strong> Did HR send any alerts about long hours? <br><em>A:</em> Yes — I got one automated alert after a week with long logged time.</li>
+                <li><strong>Q4:</strong> Do you feel the advisory is helpful? <br><em>A:</em> Mostly — it reminded me to take breaks and not overwork every day.</li>
+                <li><strong>Q5:</strong> Were managers supportive of the advisory? <br><em>A:</em> Some were — my manager told the team to prioritize. Others still expected late responses.</li>
+                <li><strong>Q6:</strong> Did it affect deadlines? <br><em>A:</em> Not really — we planned sprints better and pushed non-critical items.</li>
+                <li><strong>Q7:</strong> Any impact on customer deliverables? <br><em>A:</em> Minimal — work was rescheduled, not missed.</li>
+                <li><strong>Q8:</strong> Did you get training or guidance on time management? <br><em>A:</em> We had one short webinar on work-life balance.</li>
+                <li><strong>Q9:</strong> Were there exceptions for urgent work? <br><em>A:</em> Yes — urgent production issues still required longer hours.</li>
+                <li><strong>Q10:</strong> Did colleagues react positively? <br><em>A:</em> Mostly yes — many appreciated the nudge.</li>
+                <li><strong>Q11:</strong> Any technical tool used to monitor hours? <br><em>A:</em> An internal timesheet and occasional automatic flags were used.</li>
+                <li><strong>Q12:</strong> Do you feel pressure for after-hours emails? <br><em>A:</em> Sometimes — in some teams people still message late though it's discouraged.</li>
+                <li><strong>Q13:</strong> Would you like this advisory to be permanent policy? <br><em>A:</em> Yes, if it includes clear manager buy-in and exceptions process.</li>
+                <li><strong>Q14:</strong> Did the advisory include penalties? <br><em>A:</em> No — it was advisory and focused on wellness rather than punishment.</li>
+                <li><strong>Q15:</strong> Did you take more breaks after the advisory? <br><em>A:</em> Yes — I started taking a proper lunch break and short walks.</li>
+                <li><strong>Q16:</strong> Any measurable improvement in stress? <br><em>A:</em> Slightly — I felt less tired at the end of the day.</li>
+                <li><strong>Q17:</strong> How did team meetings change? <br><em>A:</em> Meetings were tightened and fewer off-hour meetings were scheduled.</li>
+                <li><strong>Q18:</strong> Did you face any trouble finishing work on time? <br><em>A:</em> Occasionally — when deadlines coincided I stayed late once or twice.</li>
+                <li><strong>Q19:</strong> Would you recommend this advisory to other companies? <br><em>A:</em> Yes — with strong manager alignment and realistic deadlines.</li>
+                <li><strong>Q20:</strong> Final thoughts on company support for well-being? <br><em>A:</em> Good start — I hope they follow up with more wellness programs and enforce manager accountability.</li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="copyright mt-4">
+            © Created by <strong>Shravya Sri</strong> for educational purposes — to submit to <strong>Dr. M. Showry</strong>, Professor, IBS.
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: CASE 2 - WESTERN INDIA MATCH -->
+      <div class="tab-pane fade" id="tab4">
+        <div class="panel case2 animate__animated animate__fadeInUp">
+          <h3 class="title">Case Study 2 — Western India Match Co. Ltd. v. Workmen (AIR 1973 SC 2650)</h3>
+
+          <h6 class="mt-2">What is this case?</h6>
+          <p class="muted">A Supreme Court judgment that confirmed certified standing orders prevail over oral directions and emphasised subsistence allowance during suspension and timely disciplinary inquiry.</p>
+
+          <h6 class="mt-3">Background</h6>
+          <ul class="muted">
+            <li>Employees said the employer ignored certified standing orders and gave oral instructions that contradict the written rules.</li>
+            <li>Workers were suspended for long periods without sufficient subsistence allowance and inquiries were delayed.</li>
+            <li>The dispute moved from the Labour Court to the Supreme Court for final interpretation.</li>
+          </ul>
+
+          <h6 class="mt-3">Problem / Violation</h6>
+          <ul class="muted">
+            <li>Oral directions that conflict with certified standing orders.</li>
+            <li>Prolonged suspension without adequate subsistence allowance.</li>
+            <li>Delay in conducting the disciplinary inquiry.</li>
+          </ul>
+
+          <h6 class="mt-3">Judgment</h6>
+          <ul class="muted">
+            <li>Certified standing orders cannot be contradicted by oral instructions (Section effect).</li>
+            <li>Subsistence allowance during suspension pending inquiry is required in many cases.</li>
+            <li>Disciplinary proceedings must be carried out within a reasonable time — indefinite delay is not acceptable.</li>
+          </ul>
+
+          <h6 class="mt-3">Relevance / Practical lesson</h6>
+          <ul class="muted">
+            <li>Employers must follow the certified standing orders and document actions in writing.</li>
+            <li>When suspending, ensure subsistence allowance and a prompt inquiry — keep records to show fairness.</li>
+            <li>Written rules protect both employee rights and employer's need for discipline when applied properly.</li>
+          </ul>
+
+          <h6 class="mt-3">legal links</h6>
+          <ul class="muted">
+            <li><a class="link" href="https://indiankanoon.org/doc/1104358/" target="_blank">Western India Match Co. Ltd. v. Workmen — Full judgment (IndianKanoon)</a></li>
+            <li><a class="link" href="https://thelegalquotient.com/labour-laws/standing-orders-meaning-and-objects/5498/" target="_blank">Article: Standing Orders — Meaning & objects (LegalQuotient)</a></li>
+            <li><a class="link" href="https://www.legalserviceindia.com/legal/article-4547-standing-orders.html" target="_blank">Overview: Standing Orders (LegalServiceIndia)</a></li>
+          </ul>
+
+          <div class="copyright mt-4">
+            © Created by <strong>Shravya Sri</strong> for educational purposes — to submit to <strong>Dr. M. Showry</strong>, Professor, IBS.
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 5: FINDINGS -->
+      <div class="tab-pane fade" id="tab5">
+        <div class="panel findings animate__animated animate__fadeInUp">
+          <h3 class="title">Findings</h3>
+
+          <h6 class="mt-2">Case 1 — Infosys (main practical findings)</h6>
+          <ul class="muted">
+            <li>Advisories like the 9.15-hour note help create awareness and encourage healthier work patterns when managers support them.</li>
+            <li>Advisory-only approaches work best with manager accountability and realistic deadlines.</li>
+            <li>Monitoring (alerts) should be framed as supportive, not punitive, to gain employee trust.</li>
+            <li>Wellness initiatives need follow-up (training, flexible scheduling) to be effective long-term.</li>
+          </ul>
+
+          <h6 class="mt-3">Case 2 — Western India Match (main practical findings)</h6>
+          <ul class="muted">
+            <li>Certified written standing orders carry legal weight — oral instructions cannot override them.</li>
+            <li>Subsistence allowance during suspension and prompt disciplinary inquiries are legally important and protect workers from undue hardship.</li>
+            <li>Employers should keep clear written records for any disciplinary action to show compliance with standing orders.</li>
+          </ul>
+
+          <h6 class="mt-3">Overall practical recommendations (short)</h6>
+          <ol class="muted">
+            <li>Ensure company policies are documented and aligned with certified standing orders.</li>
+            <li>When suspending, pay subsistence (as required) and begin inquiry quickly — record all steps.</li>
+            <li>Use advisories for wellness (like 9.15-hour guidance) but pair them with manager training and realistic work planning.</li>
+            <li>Keep versioned policies and an audit trail for all disciplinary or wellness communications.</li>
+          </ol>
+
+
+          <div class="copyright mt-4">
+            © Created by <strong>Shravya Sri</strong> for educational purposes — to submit to <strong>Dr. M. Showry</strong>, Professor, IBS.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bootstrap + AOS Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <script>
+    AOS.init({duration:700, once:true});
+
+    // Small download helpers (JSON)
+    document.getElementById('downloadIntro').addEventListener('click', function(){
+      const intro = {
+        project: "Study of Standing Orders - Two Case Studies",
+        teamLeader: "Jyothirmayee Vajja",
+        members: [
+          {name:"Jyothirmayee Vajja", enrollment:"24BSPHH01C1470", role:"Leader"},
+          {name:"Shravya Sri Peddiraju", enrollment:"24BSPHH01C1249"},
+          {name:"Koninika Mitra", enrollment:"24BSOHH01C0639"},
+          {name:"R. Sarvani", enrollment:"24BSPHH01C1177"},
+          {name:"Revathi Dusa", enrollment:"24BSPHH01C1034"}
+        ],
+        supervisor: "Dr. M. Showry"
+      };
+      const blob = new Blob([JSON.stringify(intro,null,2)], {type:'application/json'});
+      const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href=url; a.download='intro.json'; a.click(); URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('downloadStanding').addEventListener('click', function(){
+      const checklist = {
+        items:[
+          "Classification of employees",
+          "Working hours and shifts",
+          "Suspension and subsistence allowance",
+          "Disciplinary inquiry timelines",
+          "Grievance procedure"
+        ]
+      };
+      const blob = new Blob([JSON.stringify(checklist,null,2)], {type:'application/json'});
+      const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href=url; a.download='standing_checklist.json'; a.click(); URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('downloadCase1').addEventListener('click', function(){
+      const c1 = { case:"Infosys - 9.15 advisory", source:[
+        "https://launchpad.infosysapps.com/assets/pdfs/CodeofConduct_FinalVersion_12.07.2019.pdf",
+        "https://economictimes.indiatimes.com/tech/information-tech/mind-your-health-please-infosys-flags-employees-working-longer-hours-at-home/articleshow/122144941.cms"
+      ]};
+      const blob = new Blob([JSON.stringify(c1,null,2)], {type:'application/json'}); const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='case1_infosys.json'; a.click(); URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('downloadCase2').addEventListener('click', function(){
+      const c2 = { case:"Western India Match Co. Ltd. v. Workmen (AIR 1973 SC 2650)", sources:[
+        "https://indiankanoon.org/doc/1104358/",
+        "https://thelegalquotient.com/labour-laws/standing-orders-meaning-and-objects/5498/"
+      ]};
+      const blob = new Blob([JSON.stringify(c2,null,2)], {type:'application/json'}); const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='case2_western_match.json'; a.click(); URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('downloadFindings').addEventListener('click', function(){
+      const findings = {
+        case1: ["Advisory helps with awareness","Needs manager buy-in","Monitoring should be supportive"],
+        case2: ["Written standing orders prevail","Pay subsistence when suspending","Conduct timely inquiries"]
+      };
+      const blob = new Blob([JSON.stringify(findings,null,2)], {type:'application/json'}); const url=URL.createObjectURL(blob); const a=document.createElement('a'); a.href=url; a.download='findings.json'; a.click(); URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
